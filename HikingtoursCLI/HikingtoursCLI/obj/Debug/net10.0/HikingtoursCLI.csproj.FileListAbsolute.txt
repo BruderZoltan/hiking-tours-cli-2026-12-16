@@ -1,0 +1,16 @@
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\bin\Debug\net10.0\HikingtoursCLI.exe
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\bin\Debug\net10.0\HikingtoursCLI.deps.json
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\bin\Debug\net10.0\HikingtoursCLI.runtimeconfig.json
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\bin\Debug\net10.0\HikingtoursCLI.runtimeconfig.dev.json
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\bin\Debug\net10.0\HikingtoursCLI.dll
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\bin\Debug\net10.0\HikingtoursCLI.pdb
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\obj\Debug\net10.0\HikingtoursCLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\obj\Debug\net10.0\HikingtoursCLI.AssemblyInfoInputs.cache
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\obj\Debug\net10.0\HikingtoursCLI.AssemblyInfo.cs
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\obj\Debug\net10.0\HikingtoursCLI.csproj.CoreCompileInputs.cache
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\obj\Debug\net10.0\HikingtoursCLI.dll
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\obj\Debug\net10.0\refint\HikingtoursCLI.dll
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\obj\Debug\net10.0\HikingtoursCLI.pdb
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\obj\Debug\net10.0\HikingtoursCLI.genruntimeconfig.cache
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\obj\Debug\net10.0\ref\HikingtoursCLI.dll
+C:\Users\bruder.zoltan\Desktop\hiking-tours-cli-2026-12-16\HikingtoursCLI\HikingtoursCLI\obj\Debug\net10.0\Hikingto.33760530.Up2Date
